@@ -1,0 +1,154 @@
+﻿
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>@ViewData["Title"] | Sunridge Family Practice</title>
+    <meta name="description" content="@ViewData["Description"]" />
+
+    <meta name="theme-color" content="#203f35" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <nav class="navbar navbar-expand-lg sr-nav" aria-label="Main navigation">
+        <div class="container">
+
+            <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-name">
+                    <span class="brand-title">Sunridge</span>
+                    <span class="brand-subtitle">FAMILY PRACTICE</span>
+                </span>
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-controls="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    @foreach (var (action, text) in new[]
+                    {
+                        ("Index", "Home"),
+                        ("About", "Our doctors"),
+                        ("Services", "Services"),
+                        ("PatientInfo", "Patient information"),
+                        ("Contact", "Contact")
+                    })
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="@action">
+                                @text
+                            </a>
+                        </li>
+                    }
+
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-sun"
+                           asp-controller="Home"
+                           asp-action="Contact">
+                            Request a callback
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main" class="flex-grow-1">
+        @RenderBody()
+    </main>
+
+    <footer class="sr-footer">
+        <div class="container">
+
+            <div class="row g-4 pb-4">
+
+                <div class="col-lg-5">
+                    <div class="footer-brand mb-3">
+                        <span class="brand-mark" aria-hidden="true">S</span>
+                        <span class="brand-name">
+                            <span class="brand-title">Sunridge</span>
+                            <span class="brand-subtitle">FAMILY PRACTICE</span>
+                        </span>
+                    </div>
+
+                    <p class="footer-description">
+                        Compassionate, family-centred healthcare.
+                        A welcoming place for your family's everyday
+                        healthcare needs.
+                    </p>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul class="footer-links">
+                        <li><a asp-controller="Home" asp-action="About">Our doctors</a></li>
+                        <li><a asp-controller="Home" asp-action="Services">Our services</a></li>
+                        <li><a asp-controller="Home" asp-action="PatientInfo">Patient information</a></li>
+                        <li><a asp-controller="Home" asp-action="Contact">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-4">
+                    <h2 class="footer-heading">Contact</h2>
+                    <ul class="footer-links">
+                        <li>12 Example Street, Sunridge</li>
+                        <li><a href="tel:+27120000000">012 000 0000</a></li>
+                        <li>
+                            <a asp-controller="Home" asp-action="Contact">
+                                Send us a message
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom pt-4">
+                <p class="mb-2">
+                    <strong>Medical emergency?</strong>
+                    Call 112 from a cellphone or 10177 for an ambulance.
+                </p>
+
+                <p class="mb-0">
+                    &copy; @DateTime.Now.Year Sunridge Family Practice.
+                    Fictional demonstration website.
+                    <span class="footer-separator">|</span>
+                    <a asp-controller="Home" asp-action="Privacy">Privacy notice</a>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

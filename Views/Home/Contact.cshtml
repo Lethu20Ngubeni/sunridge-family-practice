@@ -1,0 +1,60 @@
+﻿@model Sunridge_Family_Practice.ViewModels.ContactViewModel
+@{
+    ViewData["Title"] = "Contact us";
+    ViewData["Description"] = "Contact Sunridge Family Practice or request a callback.";
+}
+<div class="container py-5">
+    <div class="row g-5">
+        <div class="col-lg-6">
+            <h1>Contact us</h1>
+            <p class="alert alert-warning">For a medical emergency, do not use this form. Call 112 or 10177.</p>
+            <p>Please do not include medical details.</p>
+            <form asp-action="Contact" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+                <input asp-for="Stamp" type="hidden" />
+                <div class="hp" aria-hidden="true">
+                    <label asp-for="Website">Leave this empty</label>
+                    <input asp-for="Website" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <label asp-for="Name" class="form-label"></label>
+                <input asp-for="Name" class="form-control" autocomplete="name" />
+                <span asp-validation-for="Name" class="text-danger d-block mb-3"></span>
+
+                <label asp-for="Email" class="form-label"></label>
+                <input asp-for="Email" class="form-control" autocomplete="email" />
+                <span asp-validation-for="Email" class="text-danger d-block mb-3"></span>
+
+                <label asp-for="Phone" class="form-label"></label>
+                <input asp-for="Phone" class="form-control" autocomplete="tel" />
+                <span asp-validation-for="Phone" class="text-danger d-block mb-3"></span>
+
+                <label asp-for="Reason" class="form-label"></label>
+                <select asp-for="Reason" class="form-select">
+                    <option value="">Choose a reason</option>
+                    @foreach (var s in Sunridge_Family_Practice.ViewModels.ContactViewModel.Reasons)
+                    {
+                        <option>@s</option>
+                    }
+                </select>
+                <span asp-validation-for="Reason" class="text-danger d-block mb-3"></span>
+
+                <label asp-for="Message" class="form-label"></label>
+                <textarea asp-for="Message" class="form-control" rows="5"></textarea>
+                <span asp-validation-for="Message" class="text-danger d-block mb-3"></span>
+
+                <p class="small">We use your details only to reply to you.</p>
+                <button type="submit" class="btn btn-sun btn-lg">Send message</button>
+            </form>
+        </div>
+        <div class="col-lg-6">
+            <h2 class="h4">Find us</h2>
+            <p>12 Example Street, Sunridge (fictional)<br />Phone 012 000 0000</p>
+            <iframe title="Map of the practice area" class="w-100 border-0" height="380" loading="lazy"
+                    src="https://www.google.com/maps?q=Sunridge+Park,South+Africa&output=embed"></iframe>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

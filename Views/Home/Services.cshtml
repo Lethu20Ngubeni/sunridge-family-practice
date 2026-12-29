@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Services";
+    ViewData["Description"] = "GP consultations, child health, chronic care and minor procedures.";
+}
+@{
+    var services = new[]
+    {
+        ("General consultations", "Illness, injuries, check-ups and prescriptions."),
+        ("Child health", "Growth checks, illness and vaccinations."),
+        ("Chronic conditions", "Ongoing care for blood pressure, diabetes and asthma."),
+        ("Women’s and men’s health", "Screening and advice."),
+        ("Minor procedures", "Wound care and small procedures done in the rooms."),
+        ("Vaccinations", "Routine and travel vaccines.")
+    };
+}
+<div class="container py-5">
+    <h1>Our services</h1>
+    <div class="row g-4">
+        @foreach (var (name, text) in services)
+        {
+            <div class="col-md-6 col-lg-4"><div class="card-sr"><h2 class="h5">@name</h2><p class="mb-0">@text</p></div></div>
+        }
+    </div>
+</div>

@@ -1,0 +1,255 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    ViewData["Description"] = "Sunridge Family Practice offers welcoming, family-centred healthcare, general consultations and ongoing patient care.";
+}
+
+<!-- HERO -->
+<section class="hero hero-premium">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <span class="section-label">WELCOME TO SUNRIDGE FAMILY PRACTICE</span>
+
+                <h1>Better health begins with <span>feeling cared for.</span></h1>
+
+                <p class="lead">
+                    Thoughtful, compassionate healthcare for every stage
+                    of life. A welcoming practice where your family's
+                    wellbeing always matters.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-sun btn-lg"
+                       asp-controller="Home" asp-action="Contact">
+                        Request a callback
+                    </a>
+
+                    <a class="btn btn-outline-sr btn-lg"
+                       asp-controller="Home" asp-action="Services">
+                        Discover our services
+                    </a>
+                </div>
+
+                <div class="hero-trust mt-4">
+                    <span class="trust-dot"></span>
+                    <span>Compassionate care. Every step of the way.</span>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="hero-visual hero-visual-premium">
+                    <img src="https://images.unsplash.com/photo-1762625570087-6d98fca29531?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                         alt="Healthcare environment"
+                         fetchpriority="high" />
+
+                    <div class="hero-image-tag">
+                        <span class="hero-tag-mark">S</span>
+                        <span>
+                            <strong>Here for your family</strong>
+                            <small>Care that puts people first</small>
+                        </span>
+                    </div>
+
+                    <div class="hero-hours-card">
+                        <span class="hours-label">PLAN YOUR VISIT</span>
+                        <h2>Opening hours</h2>
+
+                        <p><span>Monday – Friday</span><strong>08:00 – 17:00</strong></p>
+                        <p><span>Saturday</span><strong>08:00 – 12:00</strong></p>
+                        <p><span>Sunday & holidays</span><strong>Closed</strong></p>
+
+                        <a href="tel:+27120000000" class="hours-call">
+                            Call 012 000 0000 →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section-padding">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <div class="intro-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1512677859289-868722942457?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                         alt="Healthcare photography"
+                         loading="lazy" />
+
+                    <div class="intro-image-caption">
+                        <span>YOUR WELLBEING MATTERS</span>
+                        <strong>Care with a personal touch.</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <span class="section-label">A MORE PERSONAL APPROACH</span>
+
+                <h2 class="display-heading">
+                    Because good healthcare is about more than medicine.
+                </h2>
+
+                <p>
+                    We believe every patient deserves to be heard,
+                    understood and treated with respect.
+                </p>
+
+                <p>
+                    Whether you are visiting for a routine consultation
+                    or seeking support with an ongoing health concern,
+                    our approach is centred around your individual needs.
+                </p>
+
+                <a class="text-link"
+                   asp-controller="Home" asp-action="About">
+                    Get to know our practice <span>→</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-showcase section-padding">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">OUR AREAS OF CARE</span>
+            <h2>Supporting your health through every stage of life.</h2>
+            <p>
+                Explore our range of family healthcare services
+                and find the support you need.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <article class="image-service-card">
+                    <div class="image-service-photo">
+                        <img src="https://images.unsplash.com/photo-1576085898477-1af31ada606a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                             alt="Healthcare service photograph"
+                             loading="lazy" />
+                    </div>
+                    <div class="image-service-content">
+                        <span class="service-number">01</span>
+                        <h3>General consultations</h3>
+                        <p>Support for everyday illnesses, check-ups and general health concerns.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="image-service-card">
+                    <div class="image-service-photo">
+                        <img src="https://images.unsplash.com/photo-1563932127565-699eeea1e17a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                             alt="Medical care photograph"
+                             loading="lazy" />
+                    </div>
+                    <div class="image-service-content">
+                        <span class="service-number">02</span>
+                        <h3>Child health</h3>
+                        <p>Healthcare support for children, growth checks and vaccinations.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="image-service-card">
+                    <div class="image-service-photo">
+                        <img src="https://images.unsplash.com/photo-1766299892549-b56b257d1ddd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                             alt="Healthcare and wellness photograph"
+                             loading="lazy" />
+                    </div>
+                    <div class="image-service-content">
+                        <span class="service-number">03</span>
+                        <h3>Chronic care</h3>
+                        <p>Ongoing monitoring and support for selected long-term conditions.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="image-service-card">
+                    <div class="image-service-photo">
+                        <img src="https://plus.unsplash.com/premium_photo-1682130157004-057c137d96d5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                             alt="Professional healthcare photograph"
+                             loading="lazy" />
+                    </div>
+                    <div class="image-service-content">
+                        <span class="service-number">04</span>
+                        <h3>Preventative care</h3>
+                        <p>Health screening, wellness advice and preventative healthcare.</p>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a class="btn btn-outline-sr btn-lg"
+               asp-controller="Home" asp-action="Services">
+                Explore all services
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRACTICE EXPERIENCE -->
+<section class="section-padding">
+    <div class="container">
+        <div class="experience-panel">
+
+            <div class="experience-image">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                     alt="Healthcare facility photograph"
+                     loading="lazy" />
+            </div>
+
+            <div class="experience-content">
+                <span class="section-label">YOUR HEALTHCARE JOURNEY</span>
+
+                <h2>A welcoming space for your family's healthcare needs.</h2>
+
+                <p>
+                    Preparing for a consultation should be simple.
+                    Find useful information about what to bring,
+                    medical aid, fees and appointments.
+                </p>
+
+                <a class="btn btn-sun"
+                   asp-controller="Home" asp-action="PatientInfo">
+                    Patient information
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CALL TO ACTION -->
+<section class="final-cta">
+    <div class="container">
+        <div class="final-cta-inner">
+            <span class="section-label">WE'RE HERE TO HELP</span>
+            <h2>Let's take care of your health.</h2>
+            <p>
+                Have a question or want to arrange a callback?
+                We'd be happy to hear from you.
+            </p>
+
+            <a class="btn btn-sun btn-lg"
+               asp-controller="Home" asp-action="Contact">
+                Get in touch
+            </a>
+        </div>
+    </div>
+</section>
